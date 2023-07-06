@@ -1,1 +1,4 @@
-Welcome to the docentes-y-alumnos wiki!
+hola bienvenidos a nuestro repositorio de docentes y alumnos
+
+
+
