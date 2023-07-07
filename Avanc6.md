@@ -1,0 +1,2 @@
+El profesor ivo puso las notas de Marcos Ceballos y Lisandro Chávez y también Los promedios de la materia matemáticas y lengua el profesor castañares también puso los las notas y los promedios de Marcos Ceballos y Lisandro Chávez
+Y las calificaciones son del 1 al 10, este sistema de calificaciones permite que los alumnos Marcos Ceballos y Lisandro Chávez puedan ver sus notas y promedios de la mejor manera hice alguna irregularidad se lo pueden avisar a sus profesores
